@@ -88,8 +88,6 @@ TikTok Shop is 35% of the business, at an average order $17 lower than the websi
 
 | Landing page | Visits | Orders |
 | --- | --- | --- |
-| /pages/black-friday-early-access | 3,639 | 1 |
-| /pages/ironsanctuary-x-stay-here | 447 | 0 |
 | /collections/wear-your-sanctuary-restock | 1,300 | 10 |
 | Pump cover product pages (Phoenix, Demon, Dead Camo, Intrusive Thoughts) | 500 to 1,200 each | 0.6% to 0.9% |
 
@@ -198,7 +196,6 @@ The core customer is a man aged 25 to 44. Women are about a quarter of buyers an
 
 Home page, on a phone:
 
-- The "Reward" button sits on top of the main headline and hides part of it.
 - The first screen is one restock banner. There is no way to choose men's, women's, jewelry or accessories without opening the menu.
 - The donation message is one small line near the bottom of the page.
 - No customer photos anywhere.
@@ -206,7 +203,8 @@ Home page, on a phone:
 
 Best-seller product page, on a phone:
 
-- **Add to Cart sits below three add-on product boxes.** A shopper has to scroll past them to buy. The first add-on box is the same shirt they are already looking at.
+- The first add-on box under the description is the same shirt the shopper is already looking at.
+- The size finder is hidden behind the "Size chart" link.
 - 27 photos in the gallery, with no order that tells a story (fit, fabric, back, size reference).
 - The size chart image is pasted at the top of the description, and the description is collapsed.
 - Size buttons are out of order: XS appears after 6XL.
@@ -276,13 +274,11 @@ Features most stores in this space do not have, which fit this brand:
 
 | Fix | Number it should move |
 | --- | --- |
-| Move Add to Cart above the add-on boxes, and remove the box that repeats the same product | Add-to-cart rate |
+| Remove the add-on box that repeats the same product (done in draft) | Add-on take rate |
 | Put size buttons in order | Add-to-cart rate |
-| Stop the Reward button covering the headline | Home page click-through |
-| Pump cover size message: add when to size down | "Too big" returns |
-| Leggings size message: add when to size up | "Too small" returns |
-| Fix or redirect the Linktree link | Link-in-bio conversion |
-| Add a shop link to the Black Friday and Stay Here pages | Leaking pages |
+| Pump cover size message: add when to size down (done in draft) | "Too big" returns |
+| Leggings size message: add when to size up (done in draft) | "Too small" returns |
+| Find which Linktree page sends the 740 visits that never buy | Link-in-bio conversion |
 | Close the 60 open returns | Clean return data |
 
 ### Phase 2, next two weeks. Data and catalog.
@@ -334,3 +330,13 @@ Showing only money already sent is the safer choice. It can always be backed by 
 - Donation counter on the home page with direct donation to Stay Here.
 - Continuous small improvements to the shopping experience.
 - A top-30 measures scorecard (section 8).
+
+## Corrections, 10 Dec
+
+Checking each fix against the live pages showed three findings in the first version of this report were wrong. They have been removed above.
+
+- **Add to Cart is not buried.** It sits above the description and add-on boxes on the live site. The first screenshot showed an out-of-date layout.
+- **The Reward button does not cover the headline.** It floats in the bottom corner of the screen; the overlap was an effect of the full-page screenshot.
+- **The two "leaking" pages are not leaks.** The Black Friday page was an email sign-up page and is already unpublished. The Stay Here page is a crisis-resources page with a donate button, and should not be judged on orders.
+
+Draft theme with the week-one fixes: "Week 1 fixes draft (Dec 10)".
